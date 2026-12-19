@@ -216,5 +216,5 @@ partners][partners] involved in the pandas community.
 [tracker]: https://github.com/pandas-dev/pandas/issues
 [partners]: https://pandas.pydata.org/about/sponsors.html
 [eco]: https://pandas.pydata.org/community/ecosystem.html#data-types
-[whatsnew]: http://pandas.pydata.org/pandas-docs/version/0.24/whatsnew/v0.24.0.html
+[whatsnew]: https://pandas.pydata.org/docs/whatsnew/v0.24.0.html
 [geopandas]: https://github.com/geopandas/geopandas
